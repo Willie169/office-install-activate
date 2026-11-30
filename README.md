@@ -1,4 +1,4 @@
-## Install Office with Office Tool and Activate Office with Ohook or KMS Host
+## Install Office with Office Tool and Activate Office with Ohook (Recommended) or KMS Host
 
 ### Install Office
 
@@ -29,7 +29,7 @@
     irm https://get.activated.win | iex
     ```
     The `irm` command in PowerShell downloads a script from a specified URL, and the `iex` command executes it.
-3. In the menu that appears, type the number corresponding to one of the Green options.
+3. In the menu that appears, type the number corresponding to Ohook.
 
 The content of <https://get.activated.win> is as below as of December 1, 2026.
 ```
