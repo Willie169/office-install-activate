@@ -1,6 +1,6 @@
 ## Install Office with Office Tool and Activate Office with Ohook (Recommended) or KMS Host
 
-### Install Office
+### Install Office with Office Tool
 
 1. Download the latest Office Tool with runtime of your architecture with runtime from [https://github.com/YerongAI/Office-Tool](https://github.com/YerongAI/Office-Tool)'s latest release.
 2. Extract it.
@@ -21,7 +21,7 @@
 17. Go to `Activate` from the sidebar.
 18. Pull down the `Licenses management`, click `Install licenses > Install`, and select the product you selected in `Deploy > Products > Add product`.
 
-### Activate with Ohook
+### Activate Office with Ohook (Recommended)
 
 1. Click the Start Menu, type PowerShell, and open it.
 2. Copy and paste the code below and press Enter:
@@ -172,9 +172,9 @@ if (-not $args) {
 } @args
 ```
 
-### Activate with KMS Host
+### Activate Office with KMS Host
 
-1. Visit [https://monitor.yerong.org/kms](https://monitor.yerong.org/kms) in a browser, copy a `KMS Host` with higher success rate and lower average time.
+1. Visit [https://monitor.yerong.org/kms](https://monitor.yerong.org/kms) and copy a `KMS Host` with higher success rate and lower average time.
 2. Go back to `Office Tool Plus.exe`'s `Activate` tab.
 3. Paste the link you copied to the blank in `KMS management > KMS host`.
 4. Click `KMS management > Set host`.
